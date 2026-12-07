@@ -8,7 +8,7 @@
 [![Libraries](https://skillicons.dev/icons?i=react,redux,vite,electron,tauri)](https://mateie.dev)
 
 ### IDEs
-[![IDEs](https://skillicons.dev/icons?i=vscode,idea)](https://mateie.dev)
+[![IDEs](https://skillicons.dev/icons?i=vscode)](https://mateie.dev)
 
 ### Operating Systems
 [![Operating Systems](https://skillicons.dev/icons?i=arch,windows,apple)](https://mateie.dev)
