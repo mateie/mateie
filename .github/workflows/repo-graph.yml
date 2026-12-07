@@ -19,7 +19,7 @@ jobs:
           node-version: 20
 
       - name: Generate graph
-        run: node scripts/repo-graph.mjs
+        run: node .github/scripts/repo-graph.mjs
         env:
           TARGET_REPO: mutualzz/mutualzz
           GH_USER: ${{ github.repository_owner }}
