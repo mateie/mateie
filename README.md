@@ -1,5 +1,5 @@
 ### Languages
-[![Languages](https://skillicons.dev/icons?i=ts,java,php,cpp,python)](https://mateie.dev)
+[![Languages](https://skillicons.dev/icons?i=ts,java,php,rust,python,cpp)](https://mateie.dev)
 
 ### Database
 [![Database](https://skillicons.dev/icons?i=postgresql,mongodb&theme=dark&perline=15)](https://mateie.dev)
