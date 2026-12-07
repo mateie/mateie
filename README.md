@@ -14,14 +14,3 @@
 [![Operating Systems](https://skillicons.dev/icons?i=arch,windows,apple)](https://mateie.dev)
 
 [![mutualzz](https://github-readme-stats.vercel.app/api/pin/?username=mutualzz&repo=mutualzz)](https://github.com/mutualzz/mutualzz)
-
-<br clear="both">
-
-<div align="left">
-<a href="https://mateie.pythonanywhere.com/link">
-  <img
-    src="https://mateie.pythonanywhere.com?scan=true&eq_color=rainbow&theme=dark"
-    alt="Current Spotify Song"
-  />
-</a>
-</div>
