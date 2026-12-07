@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const REPO = process.env.TARGET_REPO; // e.g. "mutualzz/mutualzz"
+const REPO = process.env.TARGET_REPO;
 const USER = process.env.GH_USER;
 const TOKEN = process.env.GH_TOKEN;
 
@@ -15,7 +15,6 @@ const PAD = 16;
 const TOP = 34;
 const STEP = CELL + GAP;
 
-// Snake settings
 const STEP_SEC = 0.08;
 const LEN = 6;
 const PAUSE = 12;
@@ -47,11 +46,15 @@ start.setUTCDate(start.getUTCDate() - end.getUTCDay() - (WEEKS - 1) * 7);
 
 async function fetchCounts() {
   const counts = {};
+  const emails = (process.env.EXTRA_EMAILS || "")
+    .split(",")
+    .map((e) => e.trim().toLowerCase())
+    .filter(Boolean);
+
   for (let page = 1; ; page++) {
     const url =
       `https://api.github.com/repos/${REPO}/commits` +
-      `?author=${encodeURIComponent(USER)}&since=${start.toISOString()}` +
-      `&per_page=100&page=${page}`;
+      `?since=${start.toISOString()}&per_page=100&page=${page}`;
     const res = await fetch(url, {
       headers: {
         Authorization: `Bearer ${TOKEN}`,
@@ -64,6 +67,10 @@ async function fetchCounts() {
     }
     const data = await res.json();
     for (const c of data) {
+      const mine =
+        c.author?.login?.toLowerCase() === USER.toLowerCase() ||
+        emails.includes((c.commit.author.email || "").toLowerCase());
+      if (!mine) continue;
       const day = c.commit.author.date.slice(0, 10);
       counts[day] = (counts[day] || 0) + 1;
     }
