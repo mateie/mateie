@@ -13,7 +13,7 @@
 ### Operating Systems
 [![Operating Systems](https://skillicons.dev/icons?i=arch,windows,apple)](https://mateie.dev)
 
-<img src="https://raw.githubusercontent.com/mutualzz/mutualzz/output/snake.svg" alt="Snake animation" />
+[![mutualzz](https://github-readme-stats.vercel.app/api/pin/?username=mutualzz&repo=mutualzz)](https://github.com/mutualzz/mutualzz)
 
 <br clear="both">
 
