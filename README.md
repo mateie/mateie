@@ -12,9 +12,3 @@
 
 ### Operating Systems
 [![Operating Systems](https://skillicons.dev/icons?i=arch,windows,apple)](https://mateie.dev)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mateie/mateie/main/assets/repo-snake-dark.svg" />
-  <img alt="Snake eating my mutualzz/mutualzz commits" src="https://raw.githubusercontent.com/mateie/mateie/main/assets/repo-snake.svg" />
-</picture>
-
